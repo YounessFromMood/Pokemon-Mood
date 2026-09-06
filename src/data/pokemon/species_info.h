@@ -1913,8 +1913,8 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .description = COMPOUND_STRING(
             "Ce pokémon se trouve tout en bas de la\n"
             "chaine alimentaire aquatique. Un vieu\n"
-            "dicton dit: \"Dans chaque source de vie\n"
-            "se trouve un Plankteuy\""),
+            "dicton dit: Dans chaque source de vie\n"
+            "se trouve un Plankteuy."),
         .pokemonScale = 255,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2200,7 +2200,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .description = COMPOUND_STRING(
             "De récentes études menées sur ce Pokémon\n"
             "révèlent que son ADN est composé à 33%\n"
-            "du gène Dracozium\" responsable du type\n"
+            "du gène Dracozium responsable du type\n"
             "dragon chez les Pokémon."),
         
         .cryId = CRY_NONE,
@@ -6074,8 +6074,8 @@ const struct SpeciesInfo gSpeciesInfo[] =
             "Ce pokémon se croit terriblement drôle,\n"
             "mais il ne semble pas savoir que nous ne\n"
             "comprenons pas sa langue, on ne peut\n"
-            "rien entendre d'autre que des \"pouet\n"
-            "pouet\" ..."),
+            "rien entendre d'autre que des pouet\n"
+            "pouet..."),
         .pokemonScale = 255,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -9750,7 +9750,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .weight = 50,
 
         .description = COMPOUND_STRING(
-            "Plusieurs groupes d’activistes incitent\n"
+            "Plusieurs groupes d'activistes incitent\n"
             "à capturer massivement les Fourugla.\n"
             "Dans la nature, leur stupidité\n"
             "légendaire les condamne bien souvent à\n"
@@ -10365,7 +10365,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .description = COMPOUND_STRING(
             "Fréquents à l'ouest de Joviah, ces amas\n"
             "de chairs rampants sont les vestiges\n"
-            "d’une ancienne maladie ayant ravagé la\n"
+            "d\'une ancienne maladie ayant ravagé la\n"
             "région après le départ de sa divinité"),
         .pokemonScale = 255,
         .pokemonOffset = 0,
@@ -12336,7 +12336,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
             "Apparently, every monName was an\n"
             "adventurer who have been infected. No\n"
             "one knows which one of them is the\n"
-            "original nor if it’s still alive"),
+            "original nor if it's still alive"),
         //-------------------------------------------------------------//
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_NONE,
