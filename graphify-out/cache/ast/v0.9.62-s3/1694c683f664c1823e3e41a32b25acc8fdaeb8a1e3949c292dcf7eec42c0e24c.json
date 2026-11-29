@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_src_data_pokemon_form_change_table_pointers_h", "label": "form_change_table_pointers.h", "file_type": "code", "source_file": "src/data/pokemon/form_change_table_pointers.h", "source_location": "L1"}], "edges": [], "raw_calls": [], "parse_errors": {"first_error_line": 3, "multiline_error": true}}

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_src_data_pokemon_item_effects_h", "label": "item_effects.h", "file_type": "code", "source_file": "src/data/pokemon/item_effects.h", "source_location": "L1"}], "edges": [], "raw_calls": [], "parse_errors": {"first_error_line": 177, "multiline_error": true}}

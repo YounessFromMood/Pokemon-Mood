@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_src_data_trade_h", "label": "trade.h", "file_type": "code", "source_file": "src/data/trade.h", "source_location": "L1"}], "edges": [], "raw_calls": [], "parse_errors": {"first_error_line": 60, "multiline_error": false}}

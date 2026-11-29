@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_include_constants_battle_move_effects_h", "label": "battle_move_effects.h", "file_type": "code", "source_file": "include/constants/battle_move_effects.h", "source_location": "L1"}], "edges": [], "raw_calls": [], "parse_errors": {"first_error_line": 1, "multiline_error": true}}
