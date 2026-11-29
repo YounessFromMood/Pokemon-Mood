@@ -975,6 +975,9 @@ ALIGNED(4) const u8 gText_FrontierFacilityRoomsCleared[] = _("Rooms cleared: {ST
 ALIGNED(4) const u8 gText_FrontierFacilityKOsStreak[] = _("KOs in a row: {STR_VAR_2}");
 ALIGNED(4) const u8 gText_FrontierFacilityFloorsCleared[] = _("Floors cleared: {STR_VAR_2}");
 ALIGNED(4) const u8 gText_123Dot[][3] = {_("1."), _("2."), _("3.")};
+const u8 gText_FrontierFacilityTotalCaughtSpeciesBanned[] = _(" and {STR_VAR_2} of the POKéMON species\nyou caught are inelegible");
+const u8 gText_FrontierFacilityIncluding[] = _(".\pThese include ");
+const u8 gText_FrontierFacilityAreInelegible[] = _(" are inelegible");
 
 const u8 gText_SavingDontTurnOff2[] = _("SAVING…\nDON'T TURN OFF THE POWER.");
 const u8 gText_BlenderMaxSpeedRecord[] = _("BERRY BLENDER\nMAXIMUM SPEED RECORD!");
@@ -987,66 +990,6 @@ const u8 gText_CommErrorEllipsis[] = _("Communication error…");
 const u8 gText_MoveCloserToLinkPartner[] = _("Move closer to your link partner(s).\nAvoid obstacles between partners.");
 const u8 gText_ABtnRegistrationCounter[] = _("A Button: Registration Counter");
 const u8 gText_ABtnTitleScreen[] = _("A Button: Title Screen");
-const u8 gText_Option[] = _("Options");
-//OptionTextSpeed
-const u8 gText_TextSpeed[] = _("Text Speed");
-const u8 gText_TextSpeedSlow[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Slow");
-const u8 gText_TextSpeedMid[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Mid");
-const u8 gText_TextSpeedFast[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Fast");
-const u8 gText_TextSpeedFr[] = _("Vit. Texte");
-const u8 gText_TextSpeedSlowFr[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}1");
-const u8 gText_TextSpeedMidFr[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}2");
-const u8 gText_TextSpeedFastFr[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}3");
-//OptionBattleScene
-const u8 gText_BattleScene[] = _("Battle Scene");
-const u8 gText_BattleSceneOn[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}On");
-const u8 gText_BattleSceneOff[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Off");
-const u8 gText_BattleSceneFr[] = _("Animat.Combat");
-//OptionBattleStyle
-const u8 gText_BattleStyle[] = _("Battle Style");
-const u8 gText_BattleStyleShift[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Shift");
-const u8 gText_BattleStyleSet[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Set");
-const u8 gText_BattleStyleFr[] = _("Style de Combat");
-const u8 gText_BattleStyleShiftFr[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Choix");
-const u8 gText_BattleStyleSetFr[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Défini");
-//OptionSound
-const u8 gText_Sound[] = _("Sound");
-const u8 gText_SoundMono[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Mono");
-const u8 gText_SoundStereo[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Stereo");
-const u8 gText_SoundFr[] = _("Son");
-const u8 gText_SoundStereoFr[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Stéréo");
-//OptionFrame
-const u8 gText_Frame[] = _("Frame");
-const u8 gText_FrameFr[] = _("Fenêtre");
-const u8 gText_FrameType[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Type ");
-const u8 gText_FrameTypeNumber[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}");
-//OptionCancel
-const u8 gText_OptionMenuCancel[] = _("Cancel");
-const u8 gText_OptionMenuCancelFr[] = _("Retour");
-//OptionButtonMode
-const u8 gText_ButtonMode[] = _("Button Mode");
-const u8 gText_ButtonModeFr[] = _("Mode Boutons");
-const u8 gText_ButtonTypeNormal[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Normal");
-const u8 gText_ButtonTypeLR[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}LR");
-const u8 gText_ButtonTypeLEqualsA[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}L=A");
-//Mode Langue EN_FR strings
-const u8 gText_Language[] = _("Language");
-const u8 gText_LanguageEn[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}English");
-const u8 gText_LanguageFr[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Français");
-const u8 gText_Langue[] = _("Langue");
-//Mode difficulté
-const u8 gText_Difficulty[] = _("Difficulty");
-const u8 gText_DifficultyEasy[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Easy");
-const u8 gText_DifficultyNormal[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Normal");
-const u8 gText_DifficultyHard[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Hard");
-const u8 gText_DifficultyFr[] = _("Difficulté");
-const u8 gText_DifficultyEasyFr[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Facile");
-const u8 gText_DifficultyNormalFr[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Normal");
-const u8 gText_DifficultyHardFr[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}Difficile");
-//Page d'option
-const u8 gText_SmallDot[] = _("·");
-const u8 gText_LargeDot[] = _("{EMOJI_CIRCLE}");
-const u8 gText_PageNav[] = _("{L_BUTTON}{R_BUTTON} PAGE");
 const u8 gText_NumPlayerLink[] = _("{STR_VAR_1}P LINK");
 const u8 gText_BronzeCard[] = _("BRONZE");
 const u8 gText_CopperCard[] = _("COPPER");
@@ -1292,7 +1235,7 @@ const u8 gText_TrainerHill1F[] = _("1F");
 const u8 gText_TrainerHill2F[] = _("2F");
 const u8 gText_TrainerHill3F[] = _("3F");
 const u8 gText_TrainerHill4F[] = _("4F");
-const u8 gText_TeachWhichMoveToPkmn[] = _("Teach which move to\n{STR_VAR_1}?");
+const u8 gText_TeachWhichMoveToPkmn[] = _("Teach which {STR_VAR_3} to\n{STR_VAR_1}?");
 const u8 gText_MoveRelearnerTeachMoveConfirm[] = _("Teach {STR_VAR_2}?");
 const u8 gText_MoveRelearnerPkmnLearnedMove[] = _("{STR_VAR_1} learned\n{STR_VAR_2}!");
 const u8 gText_MoveRelearnerPkmnTryingToLearnMove[] = _("{STR_VAR_1} is trying to learn\n{STR_VAR_2}.\pBut {STR_VAR_1} can't learn more\nthan four moves.\pDelete an older move to make\nroom for {STR_VAR_2}?");
@@ -1353,6 +1296,10 @@ const u8 gText_BasePointsResetToZero[] = _("{STR_VAR_1}'s base points\nwere all 
 const u8 gText_AM[] = _("AM");
 const u8 gText_PM[] = _("PM");
 const u8 gText_Relearn[] = _("{START_BUTTON} RELEARN"); // future note: don't decap this, because it mimics the summary screen BG graphics which will not get decapped
+const u8 gText_Relearn_LevelUp[] = _("{START_BUTTON} RELEARN LEVEL");
+const u8 gText_Relearn_Egg[] = _("{START_BUTTON} RELEARN EGG");
+const u8 gText_Relearn_TM[] = _("{START_BUTTON} RELEARN TM");
+const u8 gText_Relearn_Tutor[] = _("{START_BUTTON} RELEARN TUTOR");
 const u8 gText_Rename[] = _("RENAME");
 const u8 gText_CannotSendMonToBoxHM[] = _("Cannot send that mon to the box,\nbecause it knows a HM move.{PAUSE_UNTIL_PRESS}");
 const u8 gText_CannotSendMonToBoxActive[] = _("Cannot send an active battler\nto the box.{PAUSE_UNTIL_PRESS}");

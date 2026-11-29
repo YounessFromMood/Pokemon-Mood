@@ -246,25 +246,12 @@
 #define OBJ_EVENT_GFX_POKE_BALL                  239
 #define OBJ_EVENT_GFX_OW_MON                     240
 #define OBJ_EVENT_GFX_LIGHT_SPRITE               241
-/*POKEMON MOOD CUSTOM GFX*/
-#define OBJ_EVENT_GFX_BART                       242
-#define OBJ_EVENT_GFX_CHARLIZE                   243
-#define OBJ_EVENT_GFX_SARASSA                    244
-#define OBJ_EVENT_GFX_MONICA                     245
-#define OBJ_EVENT_GFX_COACH                      246
-#define OBJ_EVENT_GFX_NOBYTA                     247
-#define OBJ_EVENT_GFX_ELLY                       248
-#define OBJ_EVENT_GFX_BLAKE                      249
-#define OBJ_EVENT_GFX_GRUNT_M                    250
-#define OBJ_EVENT_GFX_GRUNT_F                    251
-#define OBJ_EVENT_GFX_BOSS                       252
-#define OBJ_EVENT_GFX_LILITH                     253
-#define OBJ_EVENT_GFX_TISANE                     254
+#define OBJ_EVENT_GFX_APRICORN_TREE              242
 
 // NOTE: The maximum amount of object events has been expanded from 255 to 65535.
 // Since dynamic graphics ids still require at least 16 free values, the actual limit
 // is 65519, but even considering follower Pokémon, this should be more than enough :)
-#define NUM_OBJ_EVENT_GFX                        255
+#define NUM_OBJ_EVENT_GFX                        243
 
 
 // These are dynamic object gfx ids.

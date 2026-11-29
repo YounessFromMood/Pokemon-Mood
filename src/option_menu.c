@@ -118,50 +118,37 @@ static void DrawOptionMenuTexts(void);
 static void DrawBgWindowFrames(void);
 
 EWRAM_DATA static bool8 sArrowPressed = FALSE;
-//Gestion des pages
-EWRAM_DATA static u8 sCurrPage = 0;
+
+static const u8 gText_Option[]             = _("OPTION");
+static const u8 gText_TextSpeedSlow[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}SLOW");
+static const u8 gText_TextSpeedMid[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}MID");
+static const u8 gText_TextSpeedFast[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}FAST");
+static const u8 gText_BattleSceneOn[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}ON");
+static const u8 gText_BattleSceneOff[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}OFF");
+static const u8 gText_BattleStyleShift[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}SHIFT");
+static const u8 gText_BattleStyleSet[]     = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}SET");
+static const u8 gText_SoundMono[]          = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}MONO");
+static const u8 gText_SoundStereo[]        = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}STEREO");
+static const u8 gText_FrameType[]          = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}TYPE");
+static const u8 gText_FrameTypeNumber[]    = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}");
+static const u8 gText_ButtonTypeNormal[]   = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}NORMAL");
+static const u8 gText_ButtonTypeLR[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}LR");
+static const u8 gText_ButtonTypeLEqualsA[] = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}L=A");
 
 static const u16 sOptionMenuText_Pal[] = INCBIN_U16("graphics/interface/option_menu_text.gbapal");
 // note: this is only used in the Japanese release
 static const u8 sEqualSignGfx[] = INCBIN_U8("graphics/interface/option_menu_equals_sign.4bpp");
 
-//Contenu de la page 1
-static const u8 *GetOptionMenuItemsNames(u8 itemIndex)
-{   
-    switch(itemIndex)
-    {
-        case MENUITEM_TEXTSPEED: 
-            return (VarGet(VAR_LANG) == 0) ? gText_TextSpeed : gText_TextSpeedFr;
-        case MENUITEM_BATTLESCENE:
-            return (VarGet(VAR_LANG) == 0) ? gText_BattleScene : gText_BattleSceneFr;
-        case MENUITEM_BATTLESTYLE: 
-            return (VarGet(VAR_LANG) == 0) ? gText_BattleStyle : gText_BattleStyleFr;
-        case MENUITEM_SOUND: 
-            return (VarGet(VAR_LANG) == 0) ? gText_Sound : gText_SoundFr;
-        case MENUITEM_BUTTONMODE: 
-            return (VarGet(VAR_LANG) == 0) ? gText_ButtonMode : gText_ButtonModeFr;
-        case MENUITEM_FRAMETYPE: 
-            return (VarGet(VAR_LANG) == 0) ? gText_Frame : gText_FrameFr;
-        default:
-            return (VarGet(VAR_LANG) == 0) ? gText_OptionMenuCancel : gText_OptionMenuCancelFr;
-    }
-};
-
-//Contenu de la page 2
-static const u8 *GetOptionMenuItemName_Pg2(u8 itemIndex)
+static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
 {
-    switch(itemIndex)
-    {
-        case MENUITEM_DIFFICULTY:
-            return (VarGet(VAR_LANG) == 0) ? gText_Difficulty : gText_DifficultyFr;
-        case MENUITEM_LANGUAGE:
-            return (VarGet(VAR_LANG) == 0) ? gText_Language : gText_Langue;
-        case MENUITEM_CANCEL_PG2:
-            return (VarGet(VAR_LANG) == 0) ? gText_OptionMenuCancel : gText_OptionMenuCancelFr;
-        default:
-            return gText_OptionMenuCancel;
-    }
-}
+    [MENUITEM_TEXTSPEED]   = COMPOUND_STRING("TEXT SPEED"),
+    [MENUITEM_BATTLESCENE] = COMPOUND_STRING("BATTLE SCENE"),
+    [MENUITEM_BATTLESTYLE] = COMPOUND_STRING("BATTLE STYLE"),
+    [MENUITEM_SOUND]       = COMPOUND_STRING("SOUND"),
+    [MENUITEM_BUTTONMODE]  = COMPOUND_STRING("BUTTON MODE"),
+    [MENUITEM_FRAMETYPE]   = COMPOUND_STRING("FRAME"),
+    [MENUITEM_CANCEL]      = COMPOUND_STRING("CANCEL"),
+};
 
 static const struct WindowTemplate sOptionMenuWinTemplates[] =
 {
