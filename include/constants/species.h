@@ -1664,7 +1664,6 @@
 #define SPECIES_ZYGARDE_MEGA                            1547
 #define SPECIES_DRAMPA_MEGA                             1548
 #define SPECIES_FALINKS_MEGA                            1549
-
 //DOOMDEX G1
 
 #define SPECIES_LILICHEN                                1550
@@ -1760,7 +1759,7 @@
 #define SPECIES_WIGINI                                  SPECIES_LILICHEN + 90
 #define SPECIES_WIGELLE                                 SPECIES_LILICHEN + 91
 #define SPECIES_WIGOUDI                                 SPECIES_LILICHEN + 92
-#define SPECIES_FROUSALE                              SPECIES_LILICHEN + 93
+#define SPECIES_FROUSALE                                SPECIES_LILICHEN + 93
 #define SPECIES_FLAMANON                                SPECIES_LILICHEN + 94 
 #define SPECIES_GUITARE_BLINDE                          SPECIES_LILICHEN + 95 
 #define SPECIES_PUYOTAN                                 SPECIES_LILICHEN + 96 
@@ -1914,6 +1913,7 @@
 //*/
 
 #define SPECIES_EGG                                     (SPECIES_JUJUBIEL + 1)
+
 #define NUM_SPECIES SPECIES_EGG
 
 #define SPECIES_SHINY_TAG 5000
